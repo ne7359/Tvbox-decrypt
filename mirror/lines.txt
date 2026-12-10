@@ -1,11 +1,11 @@
 # TVBox 接口清单（名称|URL），每行一条。作业会逐条抓取并解密成 <名称>.json 发布到 Pages。
-饭太硬|http://www.饭太硬.cc/tv
-肥猫|http://肥猫.com
-放牛|http://tvbox.王二小放牛娃.xyz
-OK|http://ok321.top/tv
-骚0|https://www.100km.top/0
+饭太硬|http://fty.888484.xyz/tv
+肥猫|http://肥猫.net
+放牛|https://9280.kstore.vip/newwex.json
+小虎斑|http://hb.小虎斑.site:25252/仅供测试
+摸鱼儿|https://fish.y456y.com/
 菜妮丝|https://tv.xn--yhqu5zs87a.top
-PG|http://152.32.170.60/leevi/PiG/raw/branch/master/jsm.json
+嗷呜|https://9763.kstore.vip/aowu.json
 道长|https://pastebin.com/raw/5NHaxyGR
 小白|http://bp.tvbox.cam/
 巧儿|http://pandown.pro/tvbox/tvbox.json
